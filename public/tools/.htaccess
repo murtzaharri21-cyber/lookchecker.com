@@ -1,0 +1,12 @@
+RewriteEngine On
+RewriteBase /tools/
+
+RewriteCond %{HTTP_HOST} ^www\.lookchecker\.com(?::443)?$ [NC,OR]
+RewriteCond %{HTTP:X-Forwarded-Host} ^www\.lookchecker\.com(?::443)?$ [NC]
+RewriteRule ^(.*)$ https://lookchecker.com/tools/$1 [R=301,L]
+
+RewriteRule ^$ ../tools.html [L]
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
+RewriteCond %{HTTP_REFERER} ^https://lookchecker\.com/tools/([^/?#]+)
+RewriteRule ^__next\.tools\.__PAGE__\.txt$ %1.txt [L]

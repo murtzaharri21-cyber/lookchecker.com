@@ -1,0 +1,10 @@
+name = "lookchecker-makeup-tryon"
+main = "src/index.ts"
+compatibility_date = "2026-11-26"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGINS = "https://lookchecker.com,https://www.lookchecker.com"

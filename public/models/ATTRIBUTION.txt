@@ -1,0 +1,26 @@
+Clothing segmentation model attribution
+
+The outfit analysis model is a browser-ready ONNX conversion of:
+mattmdjaga/segformer_b0_clothes
+https://huggingface.co/mattmdjaga/segformer_b0_clothes
+
+The source model card declares the MIT license. The converted ONNX model is
+provided by Xenova:
+https://huggingface.co/Xenova/segformer_b0_clothes
+
+The model was fine-tuned for human clothing segmentation. It identifies broad
+visible regions such as tops, pants, dresses, skirts, shoes, bags, and scarves.
+It may miss items or mislabel images, and does not determine fabric, fit,
+comfort, dress-code suitability, or personal taste.
+
+Apparent age model attribution
+
+age_googlenet.onnx is the ONNX conversion of the Levi & Hassner age network,
+published in the ONNX Model Zoo (Apache-2.0):
+https://github.com/onnx/models/tree/main/validated/vision/body_analysis/age_gender
+
+Gil Levi and Tal Hassner, "Age and Gender Classification Using Convolutional
+Neural Networks", IEEE Workshop on Analysis and Modeling of Faces and Gestures
+(AMFG) at CVPR, 2015. Trained on the Adience benchmark. It predicts one of
+eight age brackets, is often off by a bracket, and is shown only as a rough
+estimate of how old a face appears.
